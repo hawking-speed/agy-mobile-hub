@@ -1,0 +1,15 @@
+{
+  "command": "python3",
+  "args": [
+    "watcher.py"
+  ],
+  "restart_policy": "always",
+  "display_name": "Antigravity Cross-Device Sidecar",
+  "description": "Watches ~/.agent-inbox/pending/ for cross-device task envelopes and serves the authenticated Node Agent HTTP API on port 18765.",
+  "agent_permissions": {
+    "workspace_uris": [
+      "file:///path/to/your/workspace"
+    ],
+    "access_grants": []
+  }
+}

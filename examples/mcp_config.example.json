@@ -1,0 +1,36 @@
+{
+  "node_token": "CHANGE_ME_SHARED_NODE_TOKEN_32B_HEX",
+  "devices": [
+    {
+      "id": "desktop-win",
+      "name": "Desktop Workstation",
+      "subtitle": "Windows 11 Sidecar",
+      "icon": "windows",
+      "token": "CHANGE_ME_OPTIONAL_PER_DEVICE_TOKEN",
+      "endpoints": [
+        "http://100.64.0.10:18765",
+        "http://192.0.2.10:18765"
+      ]
+    },
+    {
+      "id": "laptop-mac",
+      "name": "MacBook Pro",
+      "subtitle": "macOS Primary Sidecar",
+      "icon": "mac-pro",
+      "endpoints": [
+        "http://100.64.0.11:18765",
+        "http://192.0.2.11:18765"
+      ]
+    },
+    {
+      "id": "laptop-air",
+      "name": "MacBook Air",
+      "subtitle": "macOS Portable Sidecar",
+      "icon": "mac-air",
+      "endpoints": [
+        "http://100.64.0.12:18765",
+        "http://192.0.2.12:18765"
+      ]
+    }
+  ]
+}

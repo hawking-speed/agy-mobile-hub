@@ -1,0 +1,44 @@
+# Runtime secrets & node/hub configurations (NEVER commit real configs)
+hub_config.json
+hub_config_*.json
+mcp_config*.json
+deploy_targets.json
+node_token.txt
+exec_policy.json
+
+# Private operational topology & handoff notes
+HANDOFF.md
+
+# Environment & credentials
+.env
+.env.*
+*.pem
+*.key
+
+# Runtime logs, audit trails, and backups
+audit.jsonl
+*.log
+*.bak
+*.tmp
+
+# Python bytecode & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Build & open-source release bundles
+dist/
+build/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Explicitly allow sanitized example templates
+!*.example.json
+!examples/*.json

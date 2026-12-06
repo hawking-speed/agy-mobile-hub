@@ -1,0 +1,43 @@
+{
+  "_comment": "Copy to deploy_targets.json and edit. Only SSH host aliases from ~/.ssh/config belong here; no IPs, tokens or passwords. Any key left out falls back to the built-in default. File lists are [source relative to project, destination].",
+  "ssh_timeout": 6,
+  "targets": {
+    "mac": {
+      "kind": "local",
+      "restart": "",
+      "health_url": "http://127.0.0.1:18765/api/info"
+    },
+    "win": {
+      "kind": "ssh",
+      "os": "windows",
+      "hosts": ["win", "win-ts"],
+      "files": [
+        ["node_agent.py", "C:/Users/<USER>/.gemini/antigravity/scratch/agy-mobile-hub/node_agent.py"],
+        ["agy_hub_mcp.py", "C:/Users/<USER>/.agent-bus/agy_hub_mcp.py"],
+        ["ask_claude.py", "C:/Users/<USER>/.agent-bus/ask_claude.py"],
+        ["agent-bus/send.py", "C:/Users/<USER>/.agent-bus/send.py"],
+        ["agent-bus/send-to-mac.ps1", "C:/Users/<USER>/.agent-bus/send-to-mac.ps1"]
+      ],
+      "config_files": [],
+      "restart": "",
+      "health_url": "http://127.0.0.1:18765/api/info"
+    },
+    "phone": {
+      "kind": "ssh",
+      "os": "posix",
+      "hosts": ["phone", "phone-bak", "phone-ts"],
+      "files": [["hub_server.py", "~/agy-mobile-hub/hub_server.py"]],
+      "dirs": [["static", "~/agy-mobile-hub/static"]],
+      "config_files": [["hub_config_phone.json", "~/agy-mobile-hub/hub_config.json"]],
+      "restart": "",
+      "health_url": "http://127.0.0.1:8890/api/auth/me"
+    },
+    "air": {
+      "kind": "ssh",
+      "os": "posix",
+      "hosts": ["air", "air-ts"],
+      "restart": "",
+      "health_url": "http://127.0.0.1:18765/api/info"
+    }
+  }
+}

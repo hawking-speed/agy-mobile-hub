@@ -1,0 +1,51 @@
+{
+  "node_token": "CHANGE_ME_SHARED_NODE_TOKEN_32B_HEX",
+  "allowed_origins": [
+    "https://hub.example.com"
+  ],
+  "auth": {
+    "_comment": "Generate password_hash via PBKDF2-HMAC-SHA256 (100,000 iterations) over UTF-8 password + salt. Configure top-level allowed_origins (or HUB_ALLOWED_ORIGINS env) when exposing behind an HTTPS reverse proxy.",
+    "salt": "CHANGE_ME_RANDOM_16B_HEX_SALT",
+    "password_hash": "CHANGE_ME_PBKDF2_SHA256_100K_HEX_DIGEST",
+    "session_secret": "CHANGE_ME_RANDOM_32B_HEX_SESSION_SECRET",
+    "allowed_origins": [
+      "https://hub.example.com"
+    ]
+  },
+  "devices": [
+    {
+      "id": "desktop-win",
+      "name": "Desktop Workstation",
+      "subtitle": "Windows 11 Sidecar",
+      "icon": "windows",
+      "tag": "Win",
+      "token": "CHANGE_ME_OPTIONAL_PER_DEVICE_TOKEN",
+      "endpoints": [
+        "http://100.64.0.10:18765",
+        "http://192.0.2.10:18765"
+      ]
+    },
+    {
+      "id": "laptop-mac",
+      "name": "MacBook Pro",
+      "subtitle": "macOS Primary Sidecar",
+      "icon": "mac-pro",
+      "tag": "MBP",
+      "endpoints": [
+        "http://100.64.0.11:18765",
+        "http://192.0.2.11:18765"
+      ]
+    },
+    {
+      "id": "laptop-air",
+      "name": "MacBook Air",
+      "subtitle": "macOS Portable Sidecar",
+      "icon": "mac-air",
+      "tag": "Air",
+      "endpoints": [
+        "http://100.64.0.12:18765",
+        "http://192.0.2.12:18765"
+      ]
+    }
+  ]
+}
