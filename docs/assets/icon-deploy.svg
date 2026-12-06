@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Anime Chibi Deploy Icon">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#17112b"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="52%" cy="48%" r="48%">
+      <stop offset="0%" stop-color="#f472b6" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#17112b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hair" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#faf5ff"/>
+      <stop offset="55%" stop-color="#ddd6fe"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+    <linearGradient id="rocketBody" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="60%" stop-color="#bae6fd"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="eye" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#9333ea"/>
+      <stop offset="60%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#a5f3fc"/>
+    </linearGradient>
+  </defs>
+  <rect x="6" y="6" width="244" height="244" rx="54" fill="url(#bg)" stroke="#f472b6" stroke-opacity="0.65" stroke-width="3.5"/>
+  <rect x="6" y="6" width="244" height="244" rx="54" fill="url(#glow)"/>
+  <!-- Starry Speed Lines -->
+  <path d="M40 206 L74 172 M58 220 L86 192 M186 210 L214 182" stroke="#67e8f9" stroke-opacity="0.55" stroke-width="3" stroke-linecap="round"/>
+  <path d="M46 58 L49 66 L57 69 L49 72 L46 80 L43 72 L35 69 L43 66 Z" fill="#fde047"/>
+  <path d="M206 112 L209 119 L216 122 L209 125 L206 132 L203 125 L196 122 L203 119 Z" fill="#67e8f9"/>
+  <!-- Chibi Mascot (Left-Center) -->
+  <g transform="translate(-18, 6)">
+    <path d="M62 110 C48 148, 52 198, 72 222 L172 222 C192 198, 196 148, 182 110 C172 72, 150 54, 122 54 C94 54, 72 72, 62 110 Z" fill="#8b5cf6" stroke="#312e81" stroke-width="2.5"/>
+    <path d="M74 232 C78 194, 96 178, 122 178 C148 178, 166 194, 170 232 Z" fill="#1e293b" stroke="#f472b6" stroke-width="2.5"/>
+    <ellipse cx="122" cy="128" rx="52" ry="46" fill="#fff2eb" stroke="#4c1d95" stroke-opacity="0.35" stroke-width="2"/>
+    <path d="M68 126 C68 68, 92 48, 122 48 C152 48, 176 68, 176 126" fill="none" stroke="#1e293b" stroke-width="10" stroke-linecap="round"/>
+    <path d="M68 126 C68 68, 92 48, 122 48 C152 48, 176 68, 176 126" fill="none" stroke="#f472b6" stroke-width="2.6" stroke-linecap="round"/>
+    <rect x="59" y="114" width="17" height="34" rx="8" fill="#0f172a" stroke="#f9a8d4" stroke-width="2"/>
+    <rect x="168" y="114" width="17" height="34" rx="8" fill="#0f172a" stroke="#f9a8d4" stroke-width="2"/>
+    <!-- Happy Sparkling Eyes -->
+    <g transform="translate(100, 132)">
+      <ellipse cx="0" cy="0" rx="12.5" ry="14" fill="#fff"/>
+      <ellipse cx="1" cy="1" rx="9.5" ry="11.5" fill="url(#eye)"/>
+      <circle cx="1" cy="2" r="4.5" fill="#0f172a"/>
+      <circle cx="-3.5" cy="-4" r="3.8" fill="#fff"/>
+      <path d="M-13 -5 C-6 -15, 7 -15, 13 -5" fill="none" stroke="#1e1b4b" stroke-width="3.8" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(144, 132)">
+      <ellipse cx="0" cy="0" rx="12.5" ry="14" fill="#fff"/>
+      <ellipse cx="-1" cy="1" rx="9.5" ry="11.5" fill="url(#eye)"/>
+      <circle cx="-1" cy="2" r="4.5" fill="#0f172a"/>
+      <circle cx="-3.5" cy="-4" r="3.8" fill="#fff"/>
+      <path d="M-13 -5 C-7 -15, 6 -15, 13 -5" fill="none" stroke="#1e1b4b" stroke-width="3.8" stroke-linecap="round"/>
+    </g>
+    <ellipse cx="88" cy="146" rx="8.5" ry="4.5" fill="#fb7185" opacity="0.4"/>
+    <ellipse cx="156" cy="146" rx="8.5" ry="4.5" fill="#fb7185" opacity="0.4"/>
+    <!-- Cheerful Open Smile -->
+    <path d="M113 153 C117 165, 127 165, 131 153 Z" fill="#fb7185" stroke="#be123c" stroke-width="2" stroke-linejoin="round"/>
+    <!-- Bangs -->
+    <path d="M68 122 C68 80, 92 58, 122 58 C152 58, 176 80, 176 122 C164 103, 154 102, 146 124 C138 100, 128 98, 120 126 C110 98, 100 100, 92 124 C84 102, 76 104, 68 122 Z" fill="url(#hair)" stroke="#4c1d95" stroke-opacity="0.4" stroke-width="1.8"/>
+  </g>
+  <!-- Cute Pastel Cyber Mini-Rocket Blasting Up-Right -->
+  <g transform="translate(188, 130) scale(0.92) rotate(36)">
+    <!-- Thruster Flame -->
+    <path d="M-11 40 C-14 58, -4 68, 0 78 C4 68, 14 58, 11 40 Z" fill="#fbbf24"/>
+    <path d="M-6 40 C-7 50, -2 58, 0 65 C2 58, 7 50, 6 40 Z" fill="#f472b6"/>
+    <!-- Fins -->
+    <path d="M-18 16 L-30 36 L-14 34 Z" fill="#f472b6"/>
+    <path d="M18 16 L30 36 L14 34 Z" fill="#f472b6"/>
+    <!-- Rocket Body -->
+    <path d="M0 -42 C18 -24, 22 4, 16 38 L-16 38 C-22 4, -18 -24, 0 -42 Z" fill="url(#rocketBody)" stroke="#1e293b" stroke-width="2.5"/>
+    <!-- Nose Cone Tip -->
+    <path d="M0 -42 C8 -32, 12 -24, 13 -16 L-13 -16 C-12 -24, -8 -32, 0 -42 Z" fill="#f472b6"/>
+    <!-- Porthole Window -->
+    <circle cx="0" cy="4" r="9.5" fill="#0f172a" stroke="#67e8f9" stroke-width="2.8"/>
+    <circle cx="-2.5" cy="1.5" r="2.8" fill="#ffffff" opacity="0.85"/>
+  </g>
+</svg>
